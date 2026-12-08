@@ -1,0 +1,17 @@
+Experiment 5: Process management using system calls
+
+1. Process creation using fork():
+A process is a running program with a process ID. fork creates a child process. It returns zero in the child, the child PID in the parent and -1 on failure. Parent and child have separate address spaces.
+
+2. Executing a new program using exec():
+The exec family replaces the current process image. execlp searches PATH. On success it does not return.
+
+3. Waiting for a child process:
+wait and waitpid collect the termination status of a child. A terminated child whose status has not been collected is called a zombie. WIFEXITED and WEXITSTATUS inspect normal termination.
+
+4. Process lifecycle and inspection:
+Processes can be running, sleeping, stopped or terminated. ps -ef lists processes; ps -o selects fields.
+
+Command syntax / procedure:
+ps -o pid,ppid,stat,comm; ps -ef
+gcc -Wall process.c -o process; ./process; echo $?

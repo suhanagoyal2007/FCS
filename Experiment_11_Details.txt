@@ -1,0 +1,17 @@
+Experiment 11: Creation and configuration of cloud virtual machines
+
+1. Planning a cloud VM:
+Use an authorized cloud account (AWS/GCP). Select a region, machine type, OS image (e.g., Ubuntu).
+
+2. Configuring and creating the instance:
+Set security groups, SSH key pairs, and launch the instance.
+
+3. Connecting and executing Linux commands:
+Use SSH to log into the cloud VM and run diagnostic commands.
+
+4. Stopping and cleaning up:
+Stop or terminate the instance to avoid unnecessary billing charges.
+
+Command syntax / procedure:
+Select region, machine type, Ubuntu image, disk and SSH access in the provider console.
+hostname; uname -a; cat /etc/os-release; free -h; df -h; ip addr

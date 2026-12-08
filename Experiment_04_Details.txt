@@ -1,0 +1,17 @@
+Experiment 4: Basic Linux and user status commands
+
+1. User identity and permissions:
+who shows logged-in sessions; whoami prints effective username; id shows user and group IDs. su switches user, while sudo runs a permitted command with elevated privileges.
+
+2. Help and command history:
+man opens manual pages, help explains Bash built-ins, and history lists previous commands in an interactive shell. Use / to search a manual and q to exit.
+
+3. System information:
+uname -a displays kernel information; uptime shows running time and load averages. free -h reports memory. tty identifies the terminal. cal displays a calendar and date prints the current time.
+
+4. Session and system control:
+clear clears the visible terminal. hostname prints the system name. reboot restarts the machine. echo prints text; ps lists processes.
+
+Command syntax / procedure:
+who; whoami; id; uname -a; uptime; hostname; tty; date; cal; free -h
+help cd; man ls; history; sudo -l; su -; exit; clear
