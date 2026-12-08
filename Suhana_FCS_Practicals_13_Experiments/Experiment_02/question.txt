@@ -1,0 +1,4 @@
+Experiment 02: Execution of a Program, Time Stamping and Makefile
+
+Practical task:
+Compile and run hello.c with GCC, inspect timestamps using stat and touch, and automate build/run/cleanup tasks with a Makefile.

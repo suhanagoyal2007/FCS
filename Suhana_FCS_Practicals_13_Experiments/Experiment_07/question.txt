@@ -1,0 +1,4 @@
+Experiment 07: Git Repository and Version Control
+
+Practical task:
+Create a local repository, configure an identity for that repository, inspect working and staged changes, commit a file, and review history and branches.

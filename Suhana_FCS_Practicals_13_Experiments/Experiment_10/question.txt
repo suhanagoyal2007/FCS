@@ -1,0 +1,4 @@
+Experiment 10: Cloud Computing and Service Models
+
+Practical task:
+Compare IaaS, PaaS, and SaaS and the public, private, hybrid, and community deployment models. Consider cost, responsibilities, security, and scalability. Do not create billable cloud resources without permission.

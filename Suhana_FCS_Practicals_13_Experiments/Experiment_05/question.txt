@@ -1,0 +1,4 @@
+Experiment 05: Process Management Using System Calls
+
+Practical task:
+Study fork(), exec(), and wait() by compiling and running the three small C examples: fork.c, exec.c, and wait.c.

@@ -1,0 +1,4 @@
+Experiment 01: Basic Linux Commands
+
+Practical task:
+Practise Linux setup checks, GCC installation, navigation, listing, file viewing and manipulation, and command lookup. Use lsblk to inspect storage before installation. Review every file-changing command before running it.

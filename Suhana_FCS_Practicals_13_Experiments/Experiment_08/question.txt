@@ -1,0 +1,4 @@
+Experiment 08: Linux File Management and Command Help
+
+Practical task:
+Create and edit practice files, view and search their contents, inspect permissions and symbolic links, and use find, type, man, whatis, and whereis for help. Use a fresh practice directory.
